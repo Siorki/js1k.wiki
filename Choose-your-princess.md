@@ -1,4 +1,4 @@
-**"Choose your princess"** is my entry to the 2014 edition of js1k. 
+[**"Choose your princess"**](http://js1k.com/2014-dragons/demo/1847) is my entry to the [2014 edition of js1k](http://js1k.com/2014-dragons/). 
 It consists in a simple ping-pong morphing animation between two images.
 
 The novelty is not in the concept, but rather how such an effect can be squeezed into 1024 bytes only. 
