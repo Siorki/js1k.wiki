@@ -27,6 +27,11 @@ I noticed, both in my experiments and the illustrations of the article by I.Quil
 
 300 bytes were enough space for either 75 circles or 50 lines. I ran simulations side-by-side, with each compressed image scoring according to a distance function with the original (sum for all pixels of the squared difference). The lower the score, the lesser the error, the closer the compressed image would be from the original. Scores from the line-compressed images where only marginally better from the circle-compressed ones, but to the human eye they looked more natural. Out with circles, in with lines.
 
+![Circles #1](https://raw.github.com/Siorki/js1k/master/2014-dragons/wiki_images/img1_circles.png) 
+Early runs on #1, circles vs lines.
+![Lines #1](https://raw.github.com/Siorki/js1k/master/2014-dragons/wiki_images/img1_lines.png)
+
+
 
 ## Code minification : the renderer
 
